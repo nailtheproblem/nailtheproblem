@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 184" width="840" height="184" role="img" aria-labelledby="title desc">
+<title id="title">3,412 contributions · Jan – Dec 2026</title>
+<desc id="desc">234 active days. Monthly GitHub contributions. Jan 379, Feb 372, Mar 639, Apr 170, May 162, Jun 449, Jul 290, Aug 417, Sep 279, Oct 103, Nov 77, Dec 75.</desc>
+<defs>
+  <linearGradient id="sky" x2="1" y2=".4">
+    <stop stop-color="#051029"/><stop offset="1" stop-color="#0a1e45"/>
+  </linearGradient>
+  <radialGradient id="light" cx=".75" cy="1" r=".72">
+    <stop stop-color="#164083" stop-opacity=".62"/><stop offset="1" stop-color="#163770" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="bar" x2="0" y2="1">
+    <stop stop-color="#ffdb8d"/><stop offset=".32" stop-color="#ffa55d"/><stop offset="1" stop-color="#ff7043"/>
+  </linearGradient>
+</defs>
+<rect width="840" height="184" rx="14" fill="url(#sky)"/>
+<rect width="840" height="184" rx="14" fill="url(#light)"/>
+<g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" fill="#f6f9ff">
+<text x="34" y="72" font-size="45.0" font-weight="700">3,412<tspan dx="11" dy="-2" font-size="18" font-weight="600">contributions</tspan></text>
+<text x="34" y="106" text-anchor="start" font-size="16" font-weight="500" fill="#d1ddf4">234 active days</text>
+<text x="34" y="135" text-anchor="start" font-size="15" font-weight="500" fill="#a8bddf">Jan – Dec 2026</text>
+<path d="M312 139H817" stroke="#a8c9ff" opacity="0.28"/>
+<path d="M312 92H817" stroke="#a8c9ff" opacity="0.1"/>
+<path d="M312 45H817" stroke="#a8c9ff" opacity="0.1"/>
+<rect x="322.54" y="83.25" width="21" height="55.75" rx="3" fill="url(#bar)"/>
+<text x="333.04" y="75.25" text-anchor="middle" font-size="14" font-weight="600" fill="#ffe1aa">379</text>
+<text x="333.04" y="162" text-anchor="middle" font-size="14" font-weight="500" fill="#c2d2ee">Jan</text>
+<rect x="364.62" y="84.28" width="21" height="54.72" rx="3" fill="url(#bar)"/>
+<text x="375.12" y="76.28" text-anchor="middle" font-size="14" font-weight="600" fill="#ffe1aa">372</text>
+<text x="375.12" y="162" text-anchor="middle" font-size="14" font-weight="500" fill="#c2d2ee">Feb</text>
+<rect x="406.71" y="45" width="21" height="94" rx="3" fill="url(#bar)"/>
+<text x="417.21" y="37" text-anchor="middle" font-size="14" font-weight="600" fill="#ffe1aa">639</text>
+<text x="417.21" y="162" text-anchor="middle" font-size="14" font-weight="500" fill="#c2d2ee">Mar</text>
+<rect x="448.79" y="113.99" width="21" height="25.01" rx="3" fill="url(#bar)"/>
+<text x="459.29" y="105.99" text-anchor="middle" font-size="14" font-weight="600" fill="#ffe1aa">170</text>
+<text x="459.29" y="162" text-anchor="middle" font-size="14" font-weight="500" fill="#c2d2ee">Apr</text>
+<rect x="490.88" y="115.17" width="21" height="23.83" rx="3" fill="url(#bar)"/>
+<text x="501.38" y="107.17" text-anchor="middle" font-size="14" font-weight="600" fill="#ffe1aa">162</text>
+<text x="501.38" y="162" text-anchor="middle" font-size="14" font-weight="500" fill="#c2d2ee">May</text>
+<rect x="532.96" y="72.95" width="21" height="66.05" rx="3" fill="url(#bar)"/>
+<text x="543.46" y="64.95" text-anchor="middle" font-size="14" font-weight="600" fill="#ffe1aa">449</text>
+<text x="543.46" y="162" text-anchor="middle" font-size="14" font-weight="500" fill="#c2d2ee">Jun</text>
+<rect x="575.04" y="96.34" width="21" height="42.66" rx="3" fill="url(#bar)"/>
+<text x="585.54" y="88.34" text-anchor="middle" font-size="14" font-weight="600" fill="#ffe1aa">290</text>
+<text x="585.54" y="162" text-anchor="middle" font-size="14" font-weight="500" fill="#c2d2ee">Jul</text>
+<rect x="617.12" y="77.66" width="21" height="61.34" rx="3" fill="url(#bar)"/>
+<text x="627.62" y="69.66" text-anchor="middle" font-size="14" font-weight="600" fill="#ffe1aa">417</text>
+<text x="627.62" y="162" text-anchor="middle" font-size="14" font-weight="500" fill="#c2d2ee">Aug</text>
+<rect x="659.21" y="97.96" width="21" height="41.04" rx="3" fill="url(#bar)"/>
+<text x="669.71" y="89.96" text-anchor="middle" font-size="14" font-weight="600" fill="#ffe1aa">279</text>
+<text x="669.71" y="162" text-anchor="middle" font-size="14" font-weight="500" fill="#c2d2ee">Sep</text>
+<rect x="701.29" y="123.85" width="21" height="15.15" rx="3" fill="url(#bar)"/>
+<text x="711.79" y="115.85" text-anchor="middle" font-size="14" font-weight="600" fill="#ffe1aa">103</text>
+<text x="711.79" y="162" text-anchor="middle" font-size="14" font-weight="500" fill="#c2d2ee">Oct</text>
+<rect x="743.38" y="127.67" width="21" height="11.33" rx="3" fill="url(#bar)"/>
+<text x="753.88" y="119.67" text-anchor="middle" font-size="14" font-weight="600" fill="#ffe1aa">77</text>
+<text x="753.88" y="162" text-anchor="middle" font-size="14" font-weight="500" fill="#c2d2ee">Nov</text>
+<rect x="785.46" y="127.97" width="21" height="11.03" rx="3" fill="url(#bar)"/>
+<text x="795.96" y="119.97" text-anchor="middle" font-size="14" font-weight="600" fill="#ffe1aa">75</text>
+<text x="795.96" y="162" text-anchor="middle" font-size="14" font-weight="500" fill="#c2d2ee">Dec</text>
+</g>
+</svg>
