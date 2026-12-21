@@ -1,5 +1,6 @@
 <h1>
   <picture>
+    <source media="(max-width: 767px) and (prefers-reduced-motion: no-preference)" type="image/avif" srcset="./assets/identity-mobile.avif">
     <source media="(prefers-reduced-motion: no-preference)" type="image/avif" srcset="./assets/identity-motion.avif">
     <img src="./assets/identity-static.webp" width="100%" alt="Eunhyeok Austin Jung — Problem Solver">
   </picture>
@@ -56,6 +57,8 @@ I try to fix the little things before I get too good at working round them. Ever
   <a href="https://github.com/nailtheproblem/Teum#work-report"><picture><source media="(max-width: 600px)" srcset="./assets/teum-compact.webp"><img src="./assets/teum.webp" width="32%" alt="Teum — macOS break reminders and hourly activity reports"></picture></a>
   <a href="https://github.com/nailtheproblem/oh-my-ambient"><picture><source media="(max-width: 600px)" srcset="./assets/oh-my-ambient-compact.webp"><img src="./assets/oh-my-ambient.webp" width="32%" alt="Oh My Ambient — customisable desktop widgets for macOS"></picture></a>
   <a href="https://github.com/nailtheproblem/FloatTask"><picture><source media="(max-width: 600px)" srcset="./assets/floattask-compact.webp"><img src="./assets/floattask.webp" width="32%" alt="FloatTask — a floating task list for macOS"></picture></a><br>
+  <a href="https://github.com/nailtheproblem/token-bullshit-tracker"><picture><source media="(max-width: 600px)" srcset="./assets/token-bs-tracker-compact.webp"><img src="./assets/token-bs-tracker.webp" width="97%" alt="Token Bullshit Tracker — Compare AI token usage with quota changes on macOS"></picture></a><br>
+  <a href="https://lanyard-studio.com/"><picture><source media="(max-width: 600px)" srcset="./assets/lanyardstudio-compact.webp"><img src="./assets/lanyardstudio.webp" width="97%" alt="LanyardStudio — Print name badges from a CSV"></picture></a><br>
   <a href="https://github.com/nailtheproblem/austin-docs-architecture"><picture><source media="(max-width: 600px)" srcset="./assets/agent-docs-compact.webp"><img src="./assets/agent-docs.webp" width="97%" alt="Agent Docs Architecture — a Markdown workflow for coding agents"></picture></a>
 </p>
 
