@@ -22,7 +22,8 @@ As AI gets better at writing code, what should I get better at? My answer so far
 
 #### Co-founder, product & strategy ·&nbsp;2026–&#8288;present&nbsp;·&nbsp;South&nbsp;Korea
 
-- I lead engineering and set our product and business strategy.
+- I help clients bring AI into their organisations. Sometimes my job is to cut through the hype.
+- I also build products that use AI.
 
 #### Lead Product Engineer ·&nbsp;2024–&#8288;2026&nbsp;·&nbsp;South&nbsp;Korea
 
