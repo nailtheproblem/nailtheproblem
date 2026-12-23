@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 258" width="380" height="258" role="img" aria-labelledby="title desc">
-<title id="title">3,435 contributions · Jan – Dec 2026</title>
-<desc id="desc">235 active days. Monthly GitHub contributions. Jan 379, Feb 372, Mar 639, Apr 170, May 162, Jun 449, Jul 290, Aug 417, Sep 279, Oct 103, Nov 77, Dec 98.</desc>
+<title id="title">3,448 contributions · Jan – Dec 2026</title>
+<desc id="desc">236 active days. Monthly GitHub contributions. Jan 379, Feb 372, Mar 639, Apr 170, May 162, Jun 449, Jul 290, Aug 417, Sep 279, Oct 103, Nov 77, Dec 111.</desc>
 <defs>
   <linearGradient id="sky" x2="1" y2=".4">
     <stop stop-color="#051029"/><stop offset="1" stop-color="#0a1e45"/>
@@ -15,8 +15,8 @@
 <rect width="380" height="258" rx="14" fill="url(#sky)"/>
 <rect width="380" height="258" rx="14" fill="url(#light)"/>
 <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" fill="#f6f9ff">
-<text x="22" y="53" font-size="40" font-weight="700">3,435<tspan dx="11" dy="-2" font-size="18" font-weight="600">contributions</tspan></text>
-<text x="22" y="80" text-anchor="start" font-size="15" font-weight="500" fill="#d1ddf4">235 active days</text>
+<text x="22" y="53" font-size="40" font-weight="700">3,448<tspan dx="11" dy="-2" font-size="18" font-weight="600">contributions</tspan></text>
+<text x="22" y="80" text-anchor="start" font-size="15" font-weight="500" fill="#d1ddf4">236 active days</text>
 <text x="22" y="101" text-anchor="start" font-size="13" font-weight="500" fill="#a8bddf">Jan – Dec 2026</text>
 <path d="M13 218H367" stroke="#a8c9ff" opacity="0.28"/>
 <path d="M13 176.5H367" stroke="#a8c9ff" opacity="0.1"/>
@@ -54,8 +54,8 @@
 <rect x="315.25" y="208" width="15" height="10" rx="3" fill="url(#bar)"/>
 <text x="322.75" y="200" text-anchor="middle" font-size="13" font-weight="600" fill="#ffe1aa">77</text>
 <text x="322.75" y="241" text-anchor="middle" font-size="12" font-weight="500" fill="#c2d2ee">Nov</text>
-<rect x="344.75" y="205.27" width="15" height="12.73" rx="3" fill="url(#bar)"/>
-<text x="352.25" y="197.27" text-anchor="middle" font-size="13" font-weight="600" fill="#ffe1aa">98</text>
+<rect x="344.75" y="203.58" width="15" height="14.42" rx="3" fill="url(#bar)"/>
+<text x="352.25" y="195.58" text-anchor="middle" font-size="13" font-weight="600" fill="#ffe1aa">111</text>
 <text x="352.25" y="241" text-anchor="middle" font-size="12" font-weight="500" fill="#c2d2ee">Dec</text>
 </g>
 </svg>
